@@ -1,0 +1,103 @@
+{
+  "Meta": {
+    "default": {
+      "title": "Welcome to Our Services",
+      "description": "Discover our wide range of professional services tailored to your needs.",
+      "keywords": "services, business, solutions"
+    },
+    "home": {
+      "title": "Home - Our Company",
+      "description": "Your trusted partner for professional services.",
+      "keywords": "home, company, business"
+    }
+  },
+  "Header": {
+    "logo": "Logo",
+    "searchPlaceholder": "Search services...",
+    "bookAppointment": "Book Appointment",
+    "langSwitcher": {
+      "en": "English",
+      "ar": "Arabic"
+    },
+    "nav": {
+      "home": "Home",
+      "aboutUs": "About Us",
+      "services": "Services",
+      "blog": "Blog",
+      "ourTeam": "Our Team",
+      "contactUs": "Contact Us"
+    },
+    "search": {
+      "noResults": "No services found",
+      "resultsLabel": "Search Results"
+    }
+  },
+  "Hero": {
+    "title": "Welcome to Our Services",
+    "description": "Discover our wide range of professional services tailored to your needs.",
+    "cta": "Learn More"
+  },
+  "Slider": {
+    "items": {
+      "1": {
+        "title": "Service One",
+        "description": "Explore our top-tier service tailored for excellence.",
+        "cta": "Read More"
+      },
+      "2": {
+        "title": "Service Two",
+        "description": "High-quality solutions for all your needs.",
+        "cta": "Read More"
+      }
+    }
+  },
+  "HeaderSection": {
+    "title": "Our Team",
+    "description": "Meet the dedicated professionals who drive our vision forward. Our team combines creativity, expertise, and passion to deliver meaningful results and build lasting success together."
+  },
+  "OurClients": {
+    "title": "What our clients are saying",
+    "description": "Our clients range from individual investors, to local, international as well as Fortune 500 companies.",
+    "testimonials": {
+      "1": {
+        "quote": "An exceptional team that delivered beyond expectations.",
+        "clientName": "John Doe",
+        "clientTitle": "CEO, Example Corp"
+      },
+      "2": {
+        "quote": "Outstanding service and professionalism.",
+        "clientName": "Jane Smith",
+        "clientTitle": "Founder, Acme Inc"
+      }
+    }
+  },
+  "Footer": {
+    "contacts": "Contacts",
+    "about": "About",
+    "strategy": "Our Strategy",
+    "advantages": "Our Advantages",
+    "socialResponsibility": "Social Responsibility",
+    "services": "Our Services",
+    "copyright": "© 2024. All rights reserved.",
+    "subscribe": {
+      "placeholder": "Enter your email",
+      "button": "Subscribe",
+      "loading": "Subscribing...",
+      "success": "Successfully subscribed!",
+      "error": "Failed to subscribe. Please try again."
+    }
+  },
+  "ServiceContent": {
+    "back": "Back",
+    "services": {
+      "1": {
+        "title": "Service One",
+        "description": "This is a detailed description of Service One, showcasing our expertise and commitment."
+      },
+      "2": {
+        "title": "Service Two",
+        "description": "Service Two provides innovative solutions tailored to your needs."
+      }
+    }
+  }
+}
