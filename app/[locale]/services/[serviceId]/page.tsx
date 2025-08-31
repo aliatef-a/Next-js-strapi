@@ -1,38 +1,42 @@
 import React from "react";
 import HeroService from "../_components/HeroService";
 import ServiceContent from "../_components/ServiceContent";
-import { ServiceResponse } from "@/types";
 import { getServicesPages } from "@/services/endpoints";
 
-export const generateStaticParams = async () => {
-  const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/pages?populate=*`
+export async function generateStaticParams() {
+  const services = await getServicesPages();
+  const locales = ["en", "ar"];
+
+  return locales.flatMap((locale) =>
+    services.data
+      .flatMap((service) => service.pages)
+      .map((page) => ({
+        serviceId: String(page.id), 
+        locale, 
+      }))
   );
-  const data: ServiceResponse = await res.json();
-
-  return data.data.map((service) => ({
-    serviceId: service.pages[0].id,
-  }));
-};
-
+}
 export default async function page({
   params,
+  
 }: {
-  params: { serviceId: string };
+  params: { serviceId: string; locale: string };
 }) {
-  const { serviceId } = params;
+  const { serviceId, locale } = params;
   const services = await getServicesPages();
-  const servicesPage = services.data.map((service) => service.pages);
-
-  const filteredServices = servicesPage[0].filter(
+  const servicesPage = services.data.flatMap((service) => service.pages);
+  const filteredServices = servicesPage.find(
     (service) => service.id === Number(serviceId)
   );
 
+  if (!filteredServices) {
+    return <div>Service not found</div>;
+  }
+
   return (
     <main>
-      <HeroService title={filteredServices[0].title} />
-      {/* service */}
-      <ServiceContent data={filteredServices[0]} />
+      <HeroService title={filteredServices.title} locale={locale} />
+      <ServiceContent data={filteredServices} />
     </main>
   );
 }
